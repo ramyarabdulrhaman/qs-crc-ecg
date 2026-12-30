@@ -1,0 +1,15 @@
+{
+ "mismatches": 0,
+ "cost": {
+  "edge": {
+   "params": 14690,
+   "macs": 1116176,
+   "peak_in_plus_out_values": 12000
+  },
+  "cloud": {
+   "params": 4182657,
+   "macs": 504299008,
+   "peak_in_plus_out_values": 66000
+  }
+ }
+}
