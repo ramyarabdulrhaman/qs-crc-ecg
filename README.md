@@ -48,3 +48,6 @@ Python 3.12, Windows 11, Intel i9-9980HK, 16 GB RAM, NVIDIA RTX 2080 Max-Q (8 GB
 
 ## Limits
 Int8 arithmetic is simulated. Real noise is mixed with clinical ECG by software. Latency and energy were not measured.
+
+## Licence
+The code is released under the MIT License (see `LICENSE`). The datasets keep their own licences.
